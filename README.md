@@ -16,17 +16,18 @@ I am a Data Science M.Sc. student in Germany with more than two years of profess
 
 ## Core skills
 
-- **Programming and data:** Python, SQL, MS SQL, Pandas, NumPy, scikit-learn
+- **Programming and data:** Python, PySpark, SQL, MS SQL, Pandas, NumPy, scikit-learn
 - **Data engineering:** ETL, data integration, XML, JSON, CSV, EDI X12, EDIFACT, IBM ITX/WTX
 - **Analytics and BI:** SAP Analytics Cloud, Power BI, DAX, Power Query, Tableau
-- **AI and machine learning:** classification, regression, clustering, explainable AI, generative AI, LLMs and AI agents
-- **Enterprise and cloud:** SAP, Google Cloud, SharePoint, Agile delivery and technical documentation
+- **AI and machine learning:** classification, regression, clustering, explainable AI, generative AI, LLMs and Agents
+- **Enterprise and cloud:** SAP, Google Cloud, AWS, SharePoint, Agile delivery and technical documentation
 
 ## Professional impact
 
 - Improved SQL query performance by approximately **30%** across five or more relational databases.
 - Reduced manual reporting effort by approximately **40%** through automated workflows and KPI reporting.
 - Delivered analytics visibility to more than **three cross-functional stakeholder groups**.
+- Developed Power BI dashboards using DAX and Power Query.
 
 ## Current focus
 
