@@ -1,6 +1,8 @@
 # Naresh H R
 
-### Data & AI · Data Engineering · SAP Analytics
+### Career Focus
+
+Data Analyst · Data Engineer · SAP Analytics Cloud (SAC) Analyst · Data & AI Engineer · BI Analyst
 
 I am a Data Science M.Sc. student in Germany with more than two years of professional experience in data engineering, ETL automation, enterprise data integration and analytics reporting. I build practical solutions with Python, SQL, machine learning, BI platforms and AI-powered workflows.
 
@@ -14,20 +16,36 @@ I am a Data Science M.Sc. student in Germany with more than two years of profess
 | [AI Data Analyst Agent in n8n](https://github.com/hrnareshabd/ai-data-analyst-agent-n8n) | A conversational agent that retrieves Google Sheets data, answers business questions and emails structured HTML reports. | n8n, OpenAI, Google Sheets, Gmail |
 | [Health Insurance Recommendation System](https://github.com/hrnareshabd/Health-Insurance-Recommendation-System) | A reproducible classification study with baseline comparison, model evaluation, explainability and automated testing. | Python, Pandas, scikit-learn, SHAP, GitHub Actions |
 
-## Core skills
+## Work Experience
 
-- **Programming and data:** Python, PySpark, SQL, MS SQL, Pandas, NumPy, scikit-learn
-- **Data engineering:** ETL, data integration, XML, JSON, CSV, EDI X12, EDIFACT, IBM ITX/WTX
-- **Analytics and BI:** SAP Analytics Cloud, Power BI, DAX, Power Query, Tableau
-- **AI and machine learning:** classification, regression, clustering, explainable AI, generative AI, LLMs and Agents
-- **Enterprise and cloud:** SAP, Google Cloud, AWS, SharePoint, Agile delivery and technical documentation
+**Cognizant Technology Solutions** | January 2022 – October 2024
 
-## Professional impact
+### Associate | January 2024 – October 2024
 
-- Improved SQL query performance by approximately **30%** across five or more relational databases.
-- Reduced manual reporting effort by approximately **40%** through automated workflows and KPI reporting.
-- Delivered analytics visibility to more than **three cross-functional stakeholder groups**.
-- Developed Power BI dashboards using DAX and Power Query.
+- Built modular ETL workflows with SQL and Python (Pandas) to consolidate relational data from multiple sources, saving more than six hours per week in manual data preparation across four business units.
+- Developed Power BI dashboards using DAX and Power Query to track more than 15 operational KPIs for leadership. Added upstream validation checks that reduced reporting discrepancies by approximately 35%.
+- Investigated the root causes of reporting anomalies and partnered with engineering and business teams to standardize metric definitions across more than ten datasets.
+
+### Data Analyst | January 2023 – January 2024
+
+- Extracted, transformed, and validated data from Microsoft SQL Server and MySQL to support daily and weekly operational reporting.
+- Standardized Power BI reports with reusable KPI logic, reducing duplicate reporting across four departments. Documented metric definitions and how they were calculated.
+
+### Programmer Analyst Trainee | January 2022 – January 2023
+
+- Automated recurring reporting and data integration workflows with SQL and Python, reducing manual reporting effort by approximately 40%.
+- Optimized analytical queries across more than five relational databases, reducing query execution times by approximately 30%. Processed and validated more than 100,000 records per day.
+- Built reusable parsers for XML, JSON, CSV, EDI X12, and EDIFACT, and delivered Power BI management reports for more than three cross-functional stakeholder groups.
+
+## Technical Skills
+
+- **Programming, Databases & Platforms:** SQL, Python, JavaScript, PostgreSQL, Microsoft SQL Server, MySQL, Supabase
+- **Data Engineering:** ETL/ELT, Apache Airflow, Databricks, PySpark, Delta Lake, Data Pipelines, Data Integration, Data Quality & Validation, Structured & Semi-Structured Data (JSON, XML, CSV, EDI X12, EDIFACT)
+- **Analytics & Business Intelligence:** Power BI (DAX, Power Query), Tableau, Pandas, NumPy, Exploratory Data Analysis, Statistical Analysis
+- **Machine Learning:** scikit-learn, XGBoost, CatBoost, Feature Engineering, Model Evaluation, Cross-Validation
+- **AI Engineering & Generative AI:** AI Agents, Agentic Workflows, n8n, OpenAI API, Google Gemini, Large Language Models (LLMs), Prompt Grounding, Structured Outputs, Human-in-the-Loop, Workflow Orchestration, Retrieval-Augmented Generation (RAG)
+- **Automation:** Python Automation, Workflow Automation, Process Automation, API Workflows
+- **Software Engineering & Cloud:** Git, GitHub, Docker, Linux, AWS, Software Testing, Debugging, Troubleshooting, Root-Cause Analysis, Technical Documentation
 
 ## Current focus
 
@@ -41,4 +59,4 @@ I am a Data Science M.Sc. student in Germany with more than two years of profess
 - Google Cloud Skills Boost: Generative AI, Large Language Models and Responsible AI
 - Cisco Networking Academy: Introduction to Data Science
 
-Based in Berlin, Germany · Open to Data, AI, Analytics and SAP opportunities
+Based in Berlin, Germany · Open to opportunities
