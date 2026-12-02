@@ -39,7 +39,7 @@ I am a Data Science M.Sc. student in Germany with more than two years of profess
 
 ## Technical Skills
 
-- **Programming, Databases & Platforms:** SQL, Python, JavaScript, PostgreSQL, Microsoft SQL Server, MySQL, Supabase
+- **Programming, Databases & Platforms:** SQL, Python, PostgreSQL, Microsoft SQL Server, MySQL, Supabase
 - **Data Engineering:** ETL/ELT, Apache Airflow, Databricks, PySpark, Delta Lake, Data Pipelines, Data Integration, Data Quality & Validation, Structured & Semi-Structured Data (JSON, XML, CSV, EDI X12, EDIFACT)
 - **Analytics & Business Intelligence:** Power BI (DAX, Power Query), Tableau, Pandas, NumPy, Exploratory Data Analysis, Statistical Analysis
 - **Machine Learning:** scikit-learn, XGBoost, CatBoost, Feature Engineering, Model Evaluation, Cross-Validation
