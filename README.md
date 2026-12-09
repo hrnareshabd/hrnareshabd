@@ -4,7 +4,7 @@
 
 Data Analyst · Data Engineer · SAP Analytics Cloud (SAC) Analyst · Data & AI Engineer · BI Analyst
 
-I am a Data Science M.Sc. student in Germany with more than two years of professional experience in data engineering, ETL automation, enterprise data integration and analytics reporting. I build practical solutions with Python, SQL, machine learning, BI platforms and AI-powered workflows.
+Data Science M.Sc. candidate at the University of Europe for Applied Sciences, with graduation expected in September 2027 and 2+ years of professional experience at Cognizant. My work includes preparing data from multiple sources, validating transformations, standardizing KPI definitions, and automating reporting with Python, SQL, and Power BI (DAX and Power Query). I use Microsoft Excel at an intermediate level and hold the SAP Analytics Cloud Data Analyst certification.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-View_my_work-22d3ee?style=for-the-badge&logo=netlify&logoColor=071827)](https://naresh-hr-portfolio.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/naresh-h-r/)
@@ -41,7 +41,7 @@ I am a Data Science M.Sc. student in Germany with more than two years of profess
 
 - **Programming, Databases & Platforms:** SQL, Python, PostgreSQL, Microsoft SQL Server, MySQL, Supabase
 - **Data Engineering:** ETL/ELT, Apache Airflow, Databricks, PySpark, Delta Lake, Data Pipelines, Data Integration, Data Quality & Validation, Structured & Semi-Structured Data (JSON, XML, CSV, EDI X12, EDIFACT)
-- **Analytics & Business Intelligence:** Power BI (DAX, Power Query), Tableau, Pandas, NumPy, Exploratory Data Analysis, Statistical Analysis
+- **Analytics & Business Intelligence:** Power BI (DAX, Power Query), Microsoft Excel (intermediate), Tableau, Pandas, NumPy, Exploratory Data Analysis, Statistical Analysis
 - **Machine Learning:** scikit-learn, XGBoost, CatBoost, Feature Engineering, Model Evaluation, Cross-Validation
 - **AI Engineering & Generative AI:** AI Agents, Agentic Workflows, n8n, OpenAI API, Google Gemini, Large Language Models (LLMs), Prompt Grounding, Structured Outputs, Human-in-the-Loop, Workflow Orchestration, Retrieval-Augmented Generation (RAG)
 - **Automation:** Python Automation, Workflow Automation, Process Automation, API Workflows
